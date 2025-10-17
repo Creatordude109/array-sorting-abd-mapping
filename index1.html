@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>map</title>
+    </head>
+    <body>
+        <p id="product"></p>
+        <script>
+            var numbers=[67,12,56,43,25];
+            function myfunction(num){
+                return num*7;
+            }
+            var newarray=numbers.map(myfunction);
+            document.getElementById("product").innerHTML=newarray;
+        </script>
+    </body>
+</html>
